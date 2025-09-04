@@ -16,8 +16,8 @@ public class OrderProcessor {
             observer.update(order);
         }
     }
-    public void processor(Order order){
-        System.out.println("Processing order" + order.orderId());
+    public void processOrder(Order order){
+        System.out.println("Processing order " + order.orderId() + "...");
         System.out.println("Order processed successfuly.");
         notifyObserver(order);
     }

@@ -10,7 +10,7 @@ public class PercentageDiscount implements DiscountStrategy {
     
     @Override
     public double applyDiscount(Order order) {
-        return order.getTotalPrice() - percentageDiscount*0.10;
+        return order.getTotalPrice() * (1-percentageDiscount / 100.0);
     }
     
 }

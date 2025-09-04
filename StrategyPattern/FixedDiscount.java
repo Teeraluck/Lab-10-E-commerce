@@ -10,7 +10,6 @@ public class FixedDiscount implements DiscountStrategy {
 
     @Override
     public double applyDiscount(Order order) {
-        return order.getTotalPrice() + fixedDiscount*0.10;
+        return order.getTotalPrice() - fixedDiscount;
     }
-    
 }

@@ -1,7 +1,7 @@
 package FactoryMethodPattern;
 
 public class ShipmentFactory {
-    Shipment createShipment(String type){
+    public Shipment createShipment(String type){
         if ("STANDARD".equalsIgnoreCase(type)) {
             return new StandardShipment();
         } else if ("EXPRESS".equalsIgnoreCase(type)) {

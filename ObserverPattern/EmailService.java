@@ -5,7 +5,7 @@ public class EmailService implements OrderObserver{
 
     @Override
     public void update(Order order) {
-        System.out.println("[customerEmail] Confirmation email sent to"+ order.customerEmail() + " for order " + order.orderId());
+        System.out.println("[Email Service] Confirmation email sent to customer@example.com "+ order.customerEmail() + " for order: " + order.orderId());
     }
     
 }
